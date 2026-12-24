@@ -4,9 +4,9 @@ I am a Diploma in IT graduate from Multimedia University (MMU) based in Kuala Lu
 
 What I Have Worked On
 
-• CRM Prototype: Built a web-based CRM from scratch during my internship to organize client records and track daily workflows.
+• CRM System (Final Year Project): Built a full-stack CRM application for my Diploma FYP to manage customer data and business workflows.
 
-• Web Meeting Platform: Created an early-stage browser meeting app to test real-time communication features.
+• CRM Prototype (Internship): Developed my first ever project, a web-based CRM from scratch during my internship to centralize client records and track daily tasks.
 
 • Inventory Management System: Customized an InvenTree-based stock system to manage daily inventory records.
 
