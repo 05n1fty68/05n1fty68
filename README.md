@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Mok Kai Hung
 
-<!--
-**05n1fty68/05n1fty68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Diploma in IT graduate from Multimedia University (MMU) based in Kuala Lumpur, focused on web development and learning how real applications are built, tested, and maintained.
 
-Here are some ideas to get you started:
+What I Have Worked On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• CRM Prototype: Built a web-based CRM from scratch during my internship to organize client records and track daily workflows.
+• Web Meeting Platform: Created an early-stage browser meeting app to test real-time communication features.
+• Inventory Management System: Customized an InvenTree-based stock system to manage daily inventory records.
+• AI Agent Product Page: Built a responsive promotional website introducing an AI agent product and its features.
+
+Tools I Use
+
+• Frontend: HTML, CSS, JavaScript, TypeScript, React.js, Next.js
+• Backend & Database: PHP, Laravel, MySQL, PostgreSQL
+• Workflow: Git, GitHub, Debugging & Testing
+
+Links
+
+• LinkedIn: linkedin.com
+• email: easonmok0608@gmail.com
