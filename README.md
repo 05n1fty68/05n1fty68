@@ -12,7 +12,7 @@ What I Have Worked On
 
 • AI Agent Product Page: Built a responsive promotional website introducing an AI agent product and its features.
 
-Tools I Have Use
+Tools I Have Used
 
 • Frontend: HTML, CSS, JavaScript, TypeScript, React.js, Next.js
 
